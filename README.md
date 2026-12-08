@@ -1,4 +1,4 @@
-# Niklas Marder
+# Niklas
 
 Software Engineer at SAP, pursuing an MSc at the University of Potsdam.
 I work mostly on backend systems, developer tooling, and things that make other software work better.
